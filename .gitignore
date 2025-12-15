@@ -1,0 +1,53 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# =========================
+# Ambientes virtuais
+# =========================
+.venv/
+venv/
+env/
+
+# =========================
+# Jupyter Notebook
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# Logs e temporários
+# =========================
+*.log
+*.tmp
+
+# =========================
+# Sistema operacional
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# IDEs / Editores
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# Dados (ajuste conforme o projeto)
+# =========================
+data/raw/
+data/external/
+*.csv
+*.xlsx
+
+# =========================
+# Resultados gerados
+# =========================
+outputs/
+reports/
+figures/
+
